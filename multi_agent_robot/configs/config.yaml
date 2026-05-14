@@ -1,0 +1,13 @@
+robot:
+  name: lake_clean_robot
+
+vision:
+  model: yolov8n.pt
+  confidence_threshold: 0.5
+
+navigation:
+  patrol_speed: 0.2
+  target_speed: 0.5
+
+voice:
+  enabled: true

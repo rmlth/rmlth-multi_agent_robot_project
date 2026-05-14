@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+opencv-python
+ultralytics
+numpy
+pyyaml
+rclpy
